@@ -1,5 +1,5 @@
 * The advent of code 2026
-This repo contains my codes for solving the [Advent of Code 2026](https://adventofcode.com/2026)
+This repo contains my codes for solving the [[https://adventofcode.com/2026][Advent of Code 2026]]
 
 I tried to write every puzzle in a different language.
 
