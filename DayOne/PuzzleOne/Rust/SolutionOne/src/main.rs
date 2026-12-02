@@ -91,7 +91,7 @@ fn next(&mut self) -> Option<Self::Item>
 
 fn main()
 {
-    const INPUT_FILE_PATH: &str = "/home/alireza/Development/Events/AOC/26/one/input";
+    const INPUT_FILE_PATH: &str = "/home/alireza/Development/Events/AOC/26/DayOne/PuzzleOne/input"
     let input_file = match File::open(Path::new(INPUT_FILE_PATH))
     {
         Ok(file) => file,
@@ -162,7 +162,7 @@ fn solve(input_buffer: &mut BufReader<File>) -> Result<u128, String>
 #[test]
 fn testSolve()
 {
-    const TEST_FILE_PATH: &str  = "/home/alireza/Development/Events/AOC/26/one/test";
+    const TEST_FILE_PATH: &str  = "/home/alireza/Development/Events/AOC/26/DayOne/PuzzleOne/test"
     const answer: u128 = 186276;
 
     let test_file = match File::open(Path::new(TEST_FILE_PATH))
